@@ -1,0 +1,93 @@
+[
+  {
+    "group": "android",
+    "url": "https://download.java.net/openjdk/jdk17/ri/openjdk-17+35_linux-x64_bin.tar.gz",
+    "sha256": "aef49cc7aa606de2044302e757fa94c8e144818e93487081c4fd319ca858134b",
+    "kind": "tar",
+    "destination": ".local/toolchain"
+  },
+  {
+    "group": "android",
+    "url": "https://dl.google.com/android/repository/platform-35_r02.zip",
+    "sha256": "0988cacad01b38a18a47bac14a0695f246bc76c1b06c0eeb8eb0dc825ab0c8e0",
+    "kind": "zip",
+    "destination": ".local/toolchain/sdk/platforms"
+  },
+  {
+    "group": "android",
+    "url": "https://dl.google.com/android/repository/build-tools_r36_linux.zip",
+    "sha256": "5d9ac77fb6ff43d9da518a337b4fcf8f9097113df531d99ccefe80ef7ce8250b",
+    "kind": "build-tools",
+    "destination": ".local/toolchain/sdk/build-tools/36.0.0"
+  },
+  {
+    "group": "android",
+    "url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-compiler-embeddable/2.1.21/kotlin-compiler-embeddable-2.1.21.jar",
+    "sha256": "67a2e3673765f097725608cc7c843b0d8fdd94bd9af41327211361614aa57d49",
+    "kind": "file",
+    "destination": ".local/toolchain/kotlin/kotlin-compiler-embeddable-2.1.21.jar"
+  },
+  {
+    "group": "android",
+    "url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-stdlib/2.1.21/kotlin-stdlib-2.1.21.jar",
+    "sha256": "263bdc679e1f62012db7b091796279b6d71cf36f4797a98ff1ace05835f201c8",
+    "kind": "file",
+    "destination": ".local/toolchain/kotlin/kotlin-stdlib-2.1.21.jar"
+  },
+  {
+    "group": "android",
+    "url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-script-runtime/2.1.21/kotlin-script-runtime-2.1.21.jar",
+    "sha256": "d8221f445854f30ac92c248d543609e0ecb5d85bb5ba34c043684b013cb5b897",
+    "kind": "file",
+    "destination": ".local/toolchain/kotlin/kotlin-script-runtime-2.1.21.jar"
+  },
+  {
+    "group": "android",
+    "url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-reflect/1.6.10/kotlin-reflect-1.6.10.jar",
+    "sha256": "3277ac102ae17aad10a55abec75ff5696c8d109790396434b496e75087854203",
+    "kind": "file",
+    "destination": ".local/toolchain/kotlin/kotlin-reflect-1.6.10.jar"
+  },
+  {
+    "group": "android",
+    "url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-daemon-embeddable/2.1.21/kotlin-daemon-embeddable-2.1.21.jar",
+    "sha256": "9401effd82de8606df3289308a275cc1d3573768665ca5edd09dc319c71715f4",
+    "kind": "file",
+    "destination": ".local/toolchain/kotlin/kotlin-daemon-embeddable-2.1.21.jar"
+  },
+  {
+    "group": "android",
+    "url": "https://repo.maven.apache.org/maven2/org/jetbrains/intellij/deps/trove4j/1.0.20200330/trove4j-1.0.20200330.jar",
+    "sha256": "c5fd725bffab51846bf3c77db1383c60aaaebfe1b7fe2f00d23fe1b7df0a439d",
+    "kind": "file",
+    "destination": ".local/toolchain/kotlin/trove4j-1.0.20200330.jar"
+  },
+  {
+    "group": "android",
+    "url": "https://repo.maven.apache.org/maven2/org/jetbrains/kotlinx/kotlinx-coroutines-core-jvm/1.8.0/kotlinx-coroutines-core-jvm-1.8.0.jar",
+    "sha256": "9860906a1937490bf5f3b06d2f0e10ef451e65b95b269f22daf68a3d1f5065c5",
+    "kind": "file",
+    "destination": ".local/toolchain/kotlin/kotlinx-coroutines-core-jvm-1.8.0.jar"
+  },
+  {
+    "group": "android",
+    "url": "https://repo.maven.apache.org/maven2/org/jetbrains/annotations/13.0/annotations-13.0.jar",
+    "sha256": "ace2a10dc8e2d5fd34925ecac03e4988b2c0f851650c94b8cef49ba1bd111478",
+    "kind": "file",
+    "destination": ".local/toolchain/kotlin/annotations-13.0.jar"
+  },
+  {
+    "group": "android",
+    "url": "https://repo.maven.apache.org/maven2/com/google/zxing/core/3.5.3/core-3.5.3.jar",
+    "sha256": "8d8064c1636fdaef7189dd9055c7d59950a8940a12f2293956446ec3c109fd82",
+    "kind": "file",
+    "destination": ".local/vendor/zxing-core-3.5.3.jar"
+  },
+  {
+    "group": "desktop",
+    "url": "https://files.pythonhosted.org/packages/dd/b8/d2d6d731733f51684bbf76bf34dab3b70a9148e8f2cef2bb544fccec681a/qrcode-8.2-py3-none-any.whl",
+    "sha256": "16e64e0716c14960108e85d853062c9e8bba5ca8252c0b4d0231b9df4060ff4f",
+    "kind": "zip",
+    "destination": ".local/vendor/python"
+  }
+]
